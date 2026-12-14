@@ -1,0 +1,7 @@
+{
+  "search_query": "(\"Finance Exchange\" AND Zenskar) OR ZenskarFinanceExchange",
+  "must_contain_any": ["finance exchange", "financeexchange"],
+  "max_posts_per_run": 50,
+  "overlap_minutes": 30,
+  "first_run_lookback_hours": 24
+}
